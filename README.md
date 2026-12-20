@@ -1,41 +1,35 @@
 # Praxis — Interactive Science Lab
 
-A fast, original take on the interactive NCERT-style science lab. Everything is drawn on a plain 2D canvas and driven by real equations — no heavy 3D engine, no waiting.
+Praxis is an independent, practical-first science lab with an original interface. The catalogue contains 144 NCERT Class 11/12 experiments; catalogue entries clearly distinguish locally rebuilt Praxis interactions from links to source labs.
 
 Live: **https://shamanthbshetty.github.io/praxis-lab/**
 
-## Experiments
+## Praxis-built experiments
 
-| Category | Lab |
-| --- | --- |
-| Optics | Lens & Mirror Bench (draggable object, principal rays) |
-| Optics | Optical Bench with Uprights (draggable candle / lens / screen) |
-| Mechanics | Simple Pendulum (live angle trace, T² relationship) |
-| Mechanics | Projectile Launcher |
-| Mechanics | Collision Lab (elastic / sticky) |
-| Electricity | Ohm's Law Circuit |
-| Waves | Refraction & Snell's Law (incl. total internal reflection) |
-| Waves | Young's Double Slit |
+- **3D Ray Optics Studio** — orbitable lens/mirror stage, principal rays, virtual extensions, draggable object, screen and image readouts.
+- **3D Optical Bench Practical** — orbitable metre bench and movable uprights; concave/convex mirrors and lenses; needle or illuminated mesh-box object; screen image; scale and eye/parallax insets; signed u/v calibration; observation table; reciprocal graph; prediction quiz; guided tour; timed mock exam; fullscreen, save and share.
+- Simple pendulum, projectile motion, collisions, Ohm's law, refraction/TIR and Young's double slit.
 
-## Why it is fast
+## Catalogue coverage
 
-- React + Vite, with each experiment code-split into its own ~2–6 kB chunk.
-- Animations run in a single `requestAnimationFrame` loop per canvas; React never re-renders for frames.
-- Fonts (Space Grotesk + IBM Plex Mono) are self-hosted — zero external requests.
-- Simulations are 2D canvas, not WebGL/three.js.
+The browse page includes all **144 entries** with class (11/12), subject, search, card/list views and explicit status. Rebuilt labs run inside Praxis; other entries open their original source experiment in a new tab. They are not represented as Praxis rebuilds.
+
+## Performance
+
+- React + Vite; simulations are code-split and are not downloaded on the catalogue page.
+- One `requestAnimationFrame` loop per active canvas/WebGL stage; animation frames don't trigger React renders.
+- Three.js and OrbitControls are lazy-loaded with the 3D optics routes.
+- Self-hosted Space Grotesk + IBM Plex Mono fonts. No runtime font CDN request.
+- GitHub Actions deploys `dist/` to GitHub Pages on pushes to `main`.
 
 ## Develop
 
 ```bash
-npm install
+npm ci
 npm run dev
+npm run build
 ```
 
-## Deploy
+## REA
 
-Pushes to `main` trigger `.github/workflows/deploy.yml`, which builds and publishes to GitHub Pages.
-
-## Install REA (optional, for reverse-engineering work)
-
-The REA skill and MCP server were installed from GitHub into `~/.config/opencode`.
-Verify with `node ~/.config/opencode/rea/node_modules/rea-agents/scripts/rea.mjs mcp doctor`.
+REA (Reverse Engineer Anything) is installed in the user's global OpenCode configuration. The live OpenSim optics bench and Geometric Optics PhET embed were inspected in the built-in browser; REA's browser scenario captured the original optics bench and its cross-origin player iframe. The static JS bundle inventory and catalogue were also analyzed/captured.

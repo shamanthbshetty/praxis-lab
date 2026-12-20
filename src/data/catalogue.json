@@ -1,0 +1,866 @@
+[
+  {
+    "id": "acid-base-solutions-phet",
+    "title": "Acid-Base Solutions (Dissociation & Ka/Kb)",
+    "grade": 11,
+    "subject": "Chemistry"
+  },
+  {
+    "id": "custom-sub-dna-electrophoresis",
+    "title": "Agarose Gel Electrophoresis DNA Restriction Chamber",
+    "grade": 12,
+    "subject": "Biology"
+  },
+  {
+    "id": "area-model-algebra-phet",
+    "title": "Area Model Algebra (Polynomial Multiplication & Binomial Expansion)",
+    "grade": 11,
+    "subject": "Mathematics"
+  },
+  {
+    "id": "atomic-radii-lab",
+    "title": "Atomic and Ionic Radii Lab",
+    "grade": 11,
+    "subject": "Chemistry"
+  },
+  {
+    "id": "atomic-interactions-phet",
+    "title": "Atomic Interactions (Lennard-Jones Potential)",
+    "grade": 11,
+    "subject": "Chemistry"
+  },
+  {
+    "id": "atomic-interactions-kinetics-phet",
+    "title": "Atomic Interactions (Potential Energy Curves & Bond Length)",
+    "grade": 12,
+    "subject": "Chemistry"
+  },
+  {
+    "id": "atom-models-lab",
+    "title": "Atomic Models Through History",
+    "grade": 11,
+    "subject": "Chemistry"
+  },
+  {
+    "id": "balancing-act-phet",
+    "title": "Balancing Act (Torque & Equilibrium)",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "balancing-chemical-equations-phet",
+    "title": "Balancing Chemical Equations",
+    "grade": 11,
+    "subject": "Chemistry"
+  },
+  {
+    "id": "balloons-and-static-electricity-phet",
+    "title": "Balloons and Static Electricity",
+    "grade": 12,
+    "subject": "Physics"
+  },
+  {
+    "id": "beers-law-lab-phet",
+    "title": "Beer's Law Lab (Spectrophotometry)",
+    "grade": 12,
+    "subject": "Chemistry"
+  },
+  {
+    "id": "bending-light-phet",
+    "title": "Bending Light (Snell's Law & Total Internal Reflection)",
+    "grade": 12,
+    "subject": "Physics"
+  },
+  {
+    "id": "classification-lab",
+    "title": "Biological Classification Lab",
+    "grade": 11,
+    "subject": "Biology"
+  },
+  {
+    "id": "blackbody-spectrum-phet",
+    "title": "Blackbody Spectrum (Quantum Theory & Planck Radiation)",
+    "grade": 12,
+    "subject": "Physics"
+  },
+  {
+    "id": "blood-group-lab",
+    "title": "Blood Group Lab",
+    "grade": 11,
+    "subject": "Biology"
+  },
+  {
+    "id": "bubble-and-bead-laboratory",
+    "title": "Bubble & Bead Laboratory",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "build-a-coaster-lab",
+    "title": "Build a Coaster",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "build-a-heat-engine",
+    "title": "Build a Heat Engine",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "build-a-molecule-phet",
+    "title": "Build a Molecule (Covalent Bonding)",
+    "grade": 11,
+    "subject": "Chemistry"
+  },
+  {
+    "id": "build-a-stronger-beam",
+    "title": "Build a Stronger Beam",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "build-an-atom-phet",
+    "title": "Build an Atom (Atomic Number & Ions)",
+    "grade": 11,
+    "subject": "Chemistry"
+  },
+  {
+    "id": "buoyancy-phet",
+    "title": "Buoyancy & Floatation",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "calculus-grapher-phet",
+    "title": "Calculus Grapher (Derivatives & Integrals)",
+    "grade": 12,
+    "subject": "Mathematics"
+  },
+  {
+    "id": "capacitor-lab-basics-phet",
+    "title": "Capacitor Lab: Basics",
+    "grade": 12,
+    "subject": "Physics"
+  },
+  {
+    "id": "cell-division-lab",
+    "title": "Cell Division Lab",
+    "grade": 11,
+    "subject": "Biology"
+  },
+  {
+    "id": "charges-and-fields-phet",
+    "title": "Charges and Fields",
+    "grade": 12,
+    "subject": "Physics"
+  },
+  {
+    "id": "circuit-construction-kit-ac-phet",
+    "title": "Circuit Construction Kit: AC (RLC Circuits)",
+    "grade": 12,
+    "subject": "Physics"
+  },
+  {
+    "id": "circuit-construction-kit-dc-phet",
+    "title": "Circuit Construction Kit: DC",
+    "grade": 12,
+    "subject": "Physics"
+  },
+  {
+    "id": "collision-arena-lab",
+    "title": "Collision Arena",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "collision-lab-phet",
+    "title": "Collision Lab (Momentum & Collisions)",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "color-vision-phet",
+    "title": "Color Vision (RGB Synthesis & Filters)",
+    "grade": 12,
+    "subject": "Physics"
+  },
+  {
+    "id": "complex-numbers-playground",
+    "title": "Complex Playground",
+    "grade": 11,
+    "subject": "Mathematics"
+  },
+  {
+    "id": "concentration-phet",
+    "title": "Concentration (Solutes & Evaporation)",
+    "grade": 12,
+    "subject": "Chemistry"
+  },
+  {
+    "id": "conic-sections-lab",
+    "title": "Conic Sections Lab",
+    "grade": 11,
+    "subject": "Mathematics"
+  },
+  {
+    "id": "coulombs-law-phet",
+    "title": "Coulomb's Law",
+    "grade": 12,
+    "subject": "Physics"
+  },
+  {
+    "id": "curve-fitting-phet",
+    "title": "Curve Fitting (Linear & Polynomial Regression)",
+    "grade": 11,
+    "subject": "Mathematics"
+  },
+  {
+    "id": "density-phet",
+    "title": "Density & Buoyancy Basics",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "diffusion-phet",
+    "title": "Diffusion & Membrane Transport",
+    "grade": 11,
+    "subject": "Biology"
+  },
+  {
+    "id": "atomic-structure-lab",
+    "title": "Discovery of Electrons, Protons, Neutrons and Rutherford’s Alpha-Ray Scattering",
+    "grade": 11,
+    "subject": "Chemistry"
+  },
+  {
+    "id": "dual-nature-lab",
+    "title": "Dual Nature of Radiation and Matter Lab",
+    "grade": 12,
+    "subject": "Physics"
+  },
+  {
+    "id": "electrochemistry-lab",
+    "title": "Electrochemistry Lab",
+    "grade": 12,
+    "subject": "Chemistry"
+  },
+  {
+    "id": "element-naming-lab",
+    "title": "Element Naming Lab",
+    "grade": 11,
+    "subject": "Chemistry"
+  },
+  {
+    "id": "energy-forms-and-changes-phet",
+    "title": "Energy Forms and Changes (Thermodynamics)",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "faradays-law-phet",
+    "title": "Faraday's Law (Electromagnetic Induction)",
+    "grade": 12,
+    "subject": "Physics"
+  },
+  {
+    "id": "forces-and-motion-basics-phet",
+    "title": "Forces and Motion: Basics",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "function-builder-phet",
+    "title": "Function Builder (Composite Functions & Inverses)",
+    "grade": 12,
+    "subject": "Mathematics"
+  },
+  {
+    "id": "functional-groups-lab",
+    "title": "Functional Groups Lab",
+    "grade": 11,
+    "subject": "Chemistry"
+  },
+  {
+    "id": "gas-in-a-box",
+    "title": "Gas in a Box",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "gas-properties-phet",
+    "title": "Gas Properties & Kinetic Theory",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "gene-expression-basics-phet",
+    "title": "Gene Expression Essentials (Transcription & Translation)",
+    "grade": 12,
+    "subject": "Biology"
+  },
+  {
+    "id": "geometric-optics-basics-phet",
+    "title": "Geometric Optics: Basics",
+    "grade": 12,
+    "subject": "Physics"
+  },
+  {
+    "id": "graphing-lines-phet",
+    "title": "Graphing Lines (Slope-Intercept & Coordinate Geometry)",
+    "grade": 11,
+    "subject": "Mathematics"
+  },
+  {
+    "id": "graphing-slope-intercept-phet",
+    "title": "Graphing Slope-Intercept Form",
+    "grade": 11,
+    "subject": "Mathematics"
+  },
+  {
+    "id": "gravity-and-orbits-phet",
+    "title": "Gravity and Orbits",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "gravity-force-lab-basics-phet",
+    "title": "Gravity Force Lab: Basics",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "heat-and-melt-bench",
+    "title": "Heat & Melt Bench",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "hookes-law-phet",
+    "title": "Hooke's Law",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "how-internet-works-lab",
+    "title": "How the Internet Works",
+    "grade": 12,
+    "subject": "Physics"
+  },
+  {
+    "id": "human-body-atlas",
+    "title": "Human Body Atlas",
+    "grade": 11,
+    "subject": "Biology"
+  },
+  {
+    "id": "human-organ-systems-3d-lab",
+    "title": "Human Organ Systems 3D",
+    "grade": 11,
+    "subject": "Biology"
+  },
+  {
+    "id": "human-organs-3d-lab",
+    "title": "Human Organs 3D",
+    "grade": 11,
+    "subject": "Biology"
+  },
+  {
+    "id": "human-brain-sensory-lab",
+    "title": "Inside the Human Brain",
+    "grade": 11,
+    "subject": "Biology"
+  },
+  {
+    "id": "integrals-lab-integrals",
+    "title": "Integrals Lab",
+    "grade": 12,
+    "subject": "Mathematics"
+  },
+  {
+    "id": "integrals-lab-applications",
+    "title": "Integrals Lab",
+    "grade": 12,
+    "subject": "Mathematics"
+  },
+  {
+    "id": "three-d-geometry-explorer",
+    "title": "Introduction to 3D Geometry",
+    "grade": 11,
+    "subject": "Mathematics"
+  },
+  {
+    "id": "isomerism-lab",
+    "title": "Isomerism Lab",
+    "grade": 11,
+    "subject": "Chemistry"
+  },
+  {
+    "id": "isotopes-and-atomic-mass-phet",
+    "title": "Isotopes and Atomic Mass",
+    "grade": 11,
+    "subject": "Chemistry"
+  },
+  {
+    "id": "iupac-naming-lab",
+    "title": "IUPAC Naming Lab",
+    "grade": 11,
+    "subject": "Chemistry"
+  },
+  {
+    "id": "john-travoltage-phet",
+    "title": "John Travoltage (Electrostatic Discharge)",
+    "grade": 12,
+    "subject": "Physics"
+  },
+  {
+    "id": "launch-lab-projectile-playground",
+    "title": "Launch Lab",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "linear-programming-lab",
+    "title": "Linear Programming Lab",
+    "grade": 12,
+    "subject": "Mathematics"
+  },
+  {
+    "id": "magnetism-lab-3d",
+    "title": "Magnetism Lab 3D",
+    "grade": 12,
+    "subject": "Physics"
+  },
+  {
+    "id": "masses-and-springs-phet",
+    "title": "Masses and Springs",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "models-of-the-hydrogen-atom-phet",
+    "title": "Models of the Hydrogen Atom (Bohr & Quantum)",
+    "grade": 12,
+    "subject": "Physics"
+  },
+  {
+    "id": "molarity-phet",
+    "title": "Molarity & Solution Concentration",
+    "grade": 12,
+    "subject": "Chemistry"
+  },
+  {
+    "id": "molecular-race-and-energy-sharing",
+    "title": "Molecular Race & Energy Sharing",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "molecule-polarity-phet",
+    "title": "Molecule Polarity (Electronegativity & Dipole Moments)",
+    "grade": 11,
+    "subject": "Chemistry"
+  },
+  {
+    "id": "molecule-shapes-phet",
+    "title": "Molecule Shapes (VSEPR Theory)",
+    "grade": 11,
+    "subject": "Chemistry"
+  },
+  {
+    "id": "molecules-and-light-phet",
+    "title": "Molecules and Light (Photochemistry & EM Absorption)",
+    "grade": 12,
+    "subject": "Physics"
+  },
+  {
+    "id": "motion-straight-line-lab",
+    "title": "Motion in a Straight Line Lab (2D)",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "human-muscular-system-lab",
+    "title": "Muscle Atlas",
+    "grade": 11,
+    "subject": "Biology"
+  },
+  {
+    "id": "natural-selection-phet",
+    "title": "Natural Selection & Population Genetics",
+    "grade": 12,
+    "subject": "Biology"
+  },
+  {
+    "id": "neuron-action-potential-phet",
+    "title": "Neuron (Action Potential & Ion Channels)",
+    "grade": 11,
+    "subject": "Biology"
+  },
+  {
+    "id": "newtons-laws-3d-lab",
+    "title": "Newton's Laws of Motion 3D",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "nuclear-lab",
+    "title": "Nuclear Lab",
+    "grade": 12,
+    "subject": "Physics"
+  },
+  {
+    "id": "ohms-law-phet",
+    "title": "Ohm's Law",
+    "grade": 12,
+    "subject": "Physics"
+  },
+  {
+    "id": "open-box-lab",
+    "title": "Open-Box Optimisation Lab",
+    "grade": 12,
+    "subject": "Mathematics"
+  },
+  {
+    "id": "optics-bench",
+    "title": "Optics Bench",
+    "grade": 12,
+    "subject": "Physics"
+  },
+  {
+    "id": "organic-analysis-lab",
+    "title": "Organic Compound Analysis Lab",
+    "grade": 12,
+    "subject": "Chemistry"
+  },
+  {
+    "id": "organic-analysis-2d-lab",
+    "title": "Organic Compound Analysis Lab (2D)",
+    "grade": 11,
+    "subject": "Chemistry"
+  },
+  {
+    "id": "parallelogram-law-lab",
+    "title": "Parallelogram Law of Vectors Lab",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "sequences-series-pattern-studio",
+    "title": "Pattern Studio",
+    "grade": 11,
+    "subject": "Mathematics"
+  },
+  {
+    "id": "pendulum-lab-phet",
+    "title": "Pendulum Lab (SHM & Period)",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "custom-sub-modern-periodic-table",
+    "title": "Periodic Table Lab: Real Element Photos, Blocks, Trends and the Story of the Table",
+    "grade": 11,
+    "subject": "Chemistry"
+  },
+  {
+    "id": "periodic-trends-lab",
+    "title": "Periodic Trends Lab",
+    "grade": 11,
+    "subject": "Chemistry"
+  },
+  {
+    "id": "ph-scale-basics-phet",
+    "title": "pH Scale: Basics",
+    "grade": 11,
+    "subject": "Chemistry"
+  },
+  {
+    "id": "photosynthesis-3d-lab",
+    "title": "Photosynthesis 3D",
+    "grade": 11,
+    "subject": "Biology"
+  },
+  {
+    "id": "piston-engine-workshop",
+    "title": "Piston Engine Workshop",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "plant-anatomy-lab",
+    "title": "Plant Morphology & Anatomy Lab",
+    "grade": 11,
+    "subject": "Biology"
+  },
+  {
+    "id": "plinko-probability-phet",
+    "title": "Plinko Probability (Binomial & Normal Distribution)",
+    "grade": 12,
+    "subject": "Mathematics"
+  },
+  {
+    "id": "precision-workshop-lab",
+    "title": "Precision Measurement Bench",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "projectile-motion-phet",
+    "title": "Projectile Motion",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "purity-lab",
+    "title": "Purity Lab",
+    "grade": 11,
+    "subject": "Chemistry"
+  },
+  {
+    "id": "reactants-products-leftovers-phet",
+    "title": "Reactants, Products and Leftovers (Limiting Reagent)",
+    "grade": 11,
+    "subject": "Chemistry"
+  },
+  {
+    "id": "reaction-rate-lab",
+    "title": "Reaction Rate Lab",
+    "grade": 12,
+    "subject": "Chemistry"
+  },
+  {
+    "id": "refraction-lab",
+    "title": "Refractive Index Lab",
+    "grade": 12,
+    "subject": "Physics"
+  },
+  {
+    "id": "relations-functions-lab",
+    "title": "Relations & Functions Lab",
+    "grade": 11,
+    "subject": "Mathematics"
+  },
+  {
+    "id": "resistance-bench",
+    "title": "Resistance Bench",
+    "grade": 12,
+    "subject": "Physics"
+  },
+  {
+    "id": "resistance-in-a-wire-phet",
+    "title": "Resistance in a Wire",
+    "grade": 12,
+    "subject": "Physics"
+  },
+  {
+    "id": "rutherford-scattering-phet",
+    "title": "Rutherford Scattering (Atomic Structure)",
+    "grade": 12,
+    "subject": "Physics"
+  },
+  {
+    "id": "salt-analysis-lab",
+    "title": "Salt Analysis Lab",
+    "grade": 11,
+    "subject": "Chemistry"
+  },
+  {
+    "id": "salt-analysis-2d-lab",
+    "title": "Salt Analysis Lab (2D)",
+    "grade": 11,
+    "subject": "Chemistry"
+  },
+  {
+    "id": "semiconductor-lab",
+    "title": "Semiconductor Lab",
+    "grade": 12,
+    "subject": "Physics"
+  },
+  {
+    "id": "sets-lab",
+    "title": "Sets Lab",
+    "grade": 11,
+    "subject": "Mathematics"
+  },
+  {
+    "id": "pendulum-lab",
+    "title": "Simple Pendulum Lab",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "solar-system-lab",
+    "title": "Solar System Lab",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "spacetime-3d-lab",
+    "title": "Space-Time 3D Lab",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "spring-oscillator-workshop",
+    "title": "Spring Oscillator Workshop",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "states-of-matter-basics-phet",
+    "title": "States of Matter: Basics",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "custom-sub-stoichiometry-sendback",
+    "title": "Stoichiometry & Limiting Reagent Mass Balance Lab",
+    "grade": 11,
+    "subject": "Chemistry"
+  },
+  {
+    "id": "straight-lines-studio",
+    "title": "Straight Lines Studio",
+    "grade": 11,
+    "subject": "Mathematics"
+  },
+  {
+    "id": "stretch-until-it-yields",
+    "title": "Stretch Until It Yields",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "custom-sub-human-lungs-respiratory-system",
+    "title": "The Breathing Lung",
+    "grade": 11,
+    "subject": "Biology"
+  },
+  {
+    "id": "custom-sub-human-skeleton-locomotion-system",
+    "title": "The Human Skeleton",
+    "grade": 11,
+    "subject": "Biology"
+  },
+  {
+    "id": "cell-unit-of-life-lab",
+    "title": "The Living Cell",
+    "grade": 11,
+    "subject": "Biology"
+  },
+  {
+    "id": "custom-sub-human-heart-circulatory-system",
+    "title": "The Living Heart",
+    "grade": 11,
+    "subject": "Biology"
+  },
+  {
+    "id": "living-leaf-photosynthesis-lab",
+    "title": "The Living Leaf",
+    "grade": 11,
+    "subject": "Biology"
+  },
+  {
+    "id": "thermal-house-designer",
+    "title": "Thermal House Designer",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "titration-2d-lab",
+    "title": "Titration Lab (2D)",
+    "grade": 11,
+    "subject": "Chemistry"
+  },
+  {
+    "id": "trig-tour-phet",
+    "title": "Trig Tour (Unit Circle & Trigonometric Functions)",
+    "grade": 11,
+    "subject": "Mathematics"
+  },
+  {
+    "id": "tune-the-instrument",
+    "title": "Tune the Instrument",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "under-pressure-phet",
+    "title": "Under Pressure (Fluid Pressure)",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "vector-addition-phet",
+    "title": "Vector Addition",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "vectors-3d-lab-vectors",
+    "title": "Vectors & 3D Geometry Lab",
+    "grade": 12,
+    "subject": "Mathematics"
+  },
+  {
+    "id": "vectors-3d-lab-lines",
+    "title": "Vectors & 3D Geometry Lab",
+    "grade": 12,
+    "subject": "Mathematics"
+  },
+  {
+    "id": "vectors-real-life-lab",
+    "title": "Vectors in Real Life",
+    "grade": 12,
+    "subject": "Mathematics"
+  },
+  {
+    "id": "titration-lab",
+    "title": "Volumetric Analysis (Titration) Lab",
+    "grade": 11,
+    "subject": "Chemistry"
+  },
+  {
+    "id": "water-movement-lab",
+    "title": "Water Movement Lab",
+    "grade": 11,
+    "subject": "Biology"
+  },
+  {
+    "id": "waterworks-laboratory",
+    "title": "Waterworks Laboratory",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "wave-interference-phet",
+    "title": "Wave Interference (Young's Double Slit & Diffraction)",
+    "grade": 12,
+    "subject": "Physics"
+  },
+  {
+    "id": "wave-maker",
+    "title": "Wave Maker",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "wave-on-a-string-phet",
+    "title": "Wave on a String",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "waves-intro-phet",
+    "title": "Waves Intro (Water, Sound, Light)",
+    "grade": 11,
+    "subject": "Physics"
+  },
+  {
+    "id": "custom-sub-wave-optics-youngs",
+    "title": "Young's Double-Slit Wave Interference & Fringe Width Lab",
+    "grade": 12,
+    "subject": "Physics"
+  }
+]

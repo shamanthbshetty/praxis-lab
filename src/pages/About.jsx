@@ -4,8 +4,8 @@ export default function About() {
       <span className="section-kicker">WHY PRAXIS</span>
       <h1>A lab that keeps up with your hands.</h1>
       <p className="about__lead">
-        Praxis is an independent, lightweight take on the interactive science lab. Every experiment is drawn
-        on a canvas and driven by real equations — no heavy 3D engine, no waiting for a spinner.
+        Praxis is an independent interactive science lab with an original interface and a practical-first focus.
+        The optics experiences use real-time 3D; other rebuilt experiments use lightweight canvas simulations.
       </p>
 
       <div className="about__grid">
@@ -17,7 +17,7 @@ export default function About() {
         <article>
           <span className="about__num">02</span>
           <h3>Built for speed</h3>
-          <p>Experiments are code-split and rendered with plain canvas. The whole app works offline after first load and ships no large libraries.</p>
+          <p>Experiments are code-split. The 3D engine loads only when an optics lab opens; the catalogue and other labs stay lightweight. Fonts are self-hosted.</p>
         </article>
         <article>
           <span className="about__num">03</span>
@@ -29,9 +29,9 @@ export default function About() {
       <div className="about__cta">
         <div>
           <strong>Ready to try one?</strong>
-          <span>Eight experiments, two of them optics — including a full uprights bench.</span>
+          <span>Eight Praxis interactions, two 3D optics labs, and a 144-entry source catalogue.</span>
         </div>
-        <a className="btn btn--primary" href="#/sim/optics-bench">Open the optics bench →</a>
+        <a className="btn btn--primary" href="#/sim/optics-uprights">Open the optics practical →</a>
       </div>
     </main>
   )

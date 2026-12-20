@@ -13,7 +13,9 @@ export default function Header({ route, onHome }) {
 
         <nav className="nav" aria-label="Primary">
           <a href="#/" className={route === '/' ? 'is-active' : ''}>All labs</a>
-          <a href="#/?cat=Optics" className={route.includes('cat=Optics') ? 'is-active' : ''}>Optics</a>
+          <a href="#/class/11" className={route.startsWith('/class/11') ? 'is-active' : ''}>Class 11</a>
+          <a href="#/class/12" className={route.startsWith('/class/12') ? 'is-active' : ''}>Class 12</a>
+          <a href="#/game" className={route === '/game' ? 'is-active' : ''}>Curiosity Run</a>
           <a href="#/about" className={route === '/about' ? 'is-active' : ''}>About</a>
         </nav>
 
